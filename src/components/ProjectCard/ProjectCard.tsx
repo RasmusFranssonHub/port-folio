@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import arrowUpRight from "../../assets/icons/Vector-arrow-upp-right.svg";
 import arrowUpRightBlack from "../../assets/icons/arrowUpRightBlack.svg";
 
-
 type ProjectCardProps = {
   slug: string;
   number: string;
@@ -12,13 +11,7 @@ type ProjectCardProps = {
   alt: string;
 };
 
-function ProjectCard({
-  slug,
-  number,
-  title,
-  image,
-  alt,
-}: ProjectCardProps) {
+function ProjectCard({ slug, number, title, image, alt }: ProjectCardProps) {
   return (
     <article className="project-card">
       <Link
@@ -31,13 +24,15 @@ function ProjectCard({
         </div>
 
         <div className="project-card__info">
-          <span className="project-card__number">
-            [{number}]
-          </span>
+          <span className="project-card__number">[{number}]</span>
 
           <h3 className="project-card__title">{title}</h3>
 
-          <img src={arrowUpRightBlack} alt="Arrow to project" className="project-card__arrow" />
+          <img
+            src={arrowUpRightBlack}
+            alt="Arrow to project"
+            className="project-card__arrow"
+          />
         </div>
       </Link>
     </article>

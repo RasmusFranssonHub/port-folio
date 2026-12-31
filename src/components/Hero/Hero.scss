@@ -72,7 +72,7 @@
     position: relative;
     min-height: 100svh;
 
-      &::after {
+    &::after {
       content: "";
       position: absolute;
       bottom: 0;
@@ -112,15 +112,14 @@
     white-space: nowrap;
   }
 
-    .hero__title br {
+  .hero__title br {
     display: block;
   }
 
-    .hero__title .hero_hyphen {
+  .hero__title .hero_hyphen {
     display: none;
   }
 }
-
 
 @media (min-height: 1281px) {
   .hero {
@@ -129,5 +128,3 @@
     padding-bottom: 2rem;
   }
 }
-
-

@@ -49,12 +49,10 @@
 .projects__filter {
   display: flex;
   align-items: center;
- 
 
   gap: 1rem;
 
   padding: 1.5rem 3rem;
-
 
   border-bottom: 0.7px solid rgba($color-text, 0.7);
 
@@ -105,7 +103,7 @@
 
 .projects__clear {
   white-space: nowrap;
-  display:  flex;
+  display: flex;
   margin-left: auto;
   margin-right: 10px;
 }
@@ -129,10 +127,7 @@
 .project-card {
   min-width: 0;
   border: none;
-
 }
-
-
 
 /* =========================
    TABLET
@@ -173,7 +168,6 @@
     margin-top: 0;
   }
 
-
   /*=======================
       MOBILE TITLE
   ========================*/
@@ -192,7 +186,7 @@
     letter-spacing: -0.15rem;
   }
 
-    /*=======================
+  /*=======================
       MOBILE FILTER
   ========================*/
 
@@ -215,15 +209,15 @@
     display: none;
   }
 
-      /*=======================
+  /*=======================
       MOBILE PRIJECT GRID
   ========================*/
 
-  .projects__grid, .project-card {
+  .projects__grid,
+  .project-card {
     border: none;
-    padding-bottom: 1.5rem ;
+    padding-bottom: 1.5rem;
   }
-
 }
 
 @media (min-height: 1281px) {

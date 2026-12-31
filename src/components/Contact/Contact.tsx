@@ -27,7 +27,7 @@ export default function Contact() {
   const [errorMessage, setErrorMessage] = useState("");
 
   const handleChange = (
-    event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = event.target;
     const field = name as keyof FormData;
@@ -79,26 +79,23 @@ export default function Contact() {
     const newErrors = validateForm();
     setErrors(newErrors);
 
-  if (Object.keys(errors).length > 0) {
-    setErrorMessage("Hoppsan! Du missade något fält.");
-    setSuccessMessage("");
-    return;
-  }
+    if (Object.keys(errors).length > 0) {
+      setErrorMessage("Hoppsan! Du missade något fält.");
+      setSuccessMessage("");
+      return;
+    }
 
-  setErrorMessage("");
+    setErrorMessage("");
 
     try {
-      const response = await fetch(
-        "https://formspree.io/f/mzedkvbb",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify(formData),
-        }
-      );
+      const response = await fetch("https://formspree.io/f/mzedkvbb", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
 
       if (!response.ok) {
         setErrorMessage("Kunde inte skicka meddelandet. Försök igen.");
@@ -137,11 +134,7 @@ export default function Contact() {
             </p>
           </div>
 
-            <form
-              className="contact__form"
-              onSubmit={handleSubmit}
-              noValidate
-            >
+          <form className="contact__form" onSubmit={handleSubmit} noValidate>
             <div className="contact__fields">
               <div className="contact__field">
                 <label htmlFor="name"></label>
@@ -272,7 +265,6 @@ export default function Contact() {
                 {successMessage}
               </p>
             )}
-
           </form>
         </div>
 
@@ -282,12 +274,12 @@ export default function Contact() {
             <span className="contact__footer-value">
               rasmus.fransson11@gmail.com
             </span>
-              <img
-                src={arrowRight}
-                alt=""
-                aria-hidden="true"
-                className="arrow-icon"
-              />
+            <img
+              src={arrowRight}
+              alt=""
+              aria-hidden="true"
+              className="arrow-icon"
+            />
           </a>
 
           <a
@@ -297,12 +289,12 @@ export default function Contact() {
           >
             <span className="contact__footer-label">LINKEDIN</span>
             <span className="contact__footer-value">LinkedIn-profil</span>
-              <img
-                src={arrowRight}
-                alt=""
-                aria-hidden="true"
-                className="arrow-icon"
-              />
+            <img
+              src={arrowRight}
+              alt=""
+              aria-hidden="true"
+              className="arrow-icon"
+            />
           </a>
 
           <a
@@ -312,30 +304,27 @@ export default function Contact() {
           >
             <span className="contact__footer-label">GITHUB</span>
             <span className="contact__footer-value">GitHub-profil</span>
-              <img
-                src={arrowRight}
-                alt=""
-                aria-hidden="true"
-                className="arrow-icon"
-              />
+            <img
+              src={arrowRight}
+              alt=""
+              aria-hidden="true"
+              className="arrow-icon"
+            />
           </a>
 
           <a
             href="https://www.google.se/maps?q=Härnösand"
             target="_blank"
             rel="noreferrer"
-            >
-
+          >
             <span className="contact__footer-label">PLATS</span>
-            <span className="contact__footer-value">
-              Härnösand, Sverige
-            </span>
-              <img
-                src={arrowRight}
-                alt=""
-                aria-hidden="true"
-                className="arrow-icon"
-              />
+            <span className="contact__footer-value">Härnösand, Sverige</span>
+            <img
+              src={arrowRight}
+              alt=""
+              aria-hidden="true"
+              className="arrow-icon"
+            />
           </a>
         </footer>
       </div>

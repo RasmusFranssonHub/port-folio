@@ -7,10 +7,7 @@ function App() {
     <div className="page">
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route
-          path="/projects/:slug"
-          element={<ProjectDetails />}
-        />
+        <Route path="/projects/:slug" element={<ProjectDetails />} />
       </Routes>
     </div>
   );

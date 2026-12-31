@@ -1,3 +1,85 @@
+# Testning
+
+## E2E-testning med Playwright
+
+Jag har installerat Playwright för att automatisera tester av min portfolio.
+
+Jag har skapat 9 E2E-tester som kontrollerar:
+
+- Att startsidan laddas korrekt.
+- Att samtliga projekt visas.
+- Att projekt kan filtreras med React och TypeScript.
+- Att flera filter kan kombineras.
+- Att filtreringen kan återställas.
+- Att användaren kan öppna ett projekt.
+- Att ogiltiga projektsidor hanteras korrekt.
+
+**Testresultat:** 9 av 9 tester godkändes i Chromium.
+
+Testerna kontrollerar både positiva och negativa användarscenarier.
+
+![Resultat-TEST(9)](image.png)
+
+![bug.spec.ts](image-1.png)
+
+## Buggrättning med Playwright
+
+Under testningen upptäckte jag ett problem med navigeringen tillbaka till projektsektionen från en ogiltig projektsida.
+
+**Problem:**
+När användaren klickade på "Tillbaka till projekten" kom användaren till startsidan, men sidan scrollade inte automatiskt ner till projektsektionen.
+
+**Orsak:**
+Det fanns två HTML-element med samma ID (`projects`). Dessutom behövde ankarnavigeringen hanteras efter att React hade renderat startsidan.
+
+**Åtgärd:**
+
+- Tog bort det duplicerade ID:t från Projects-komponenten.
+- Lade till en useEffect i Home-komponenten som scrollar till projektsektionen när URL:en innehåller `#projects`.
+
+**Testresultat:**
+
+- Före åtgärd: Playwright-testet misslyckades (rött).
+- Efter åtgärd: Playwright-testet godkändes (grönt).
+
+## Kvalitetssäkring
+
+Jag har använt två kvalitetssäkringstekniker i projektet:
+
+**ESLint**
+- Används för att kontrollera kodkvalitet och identifiera potentiella problem.
+- Körs med kommandot `npm run lint`.
+- ESLint kördes utan rapporterade fel eller varningar.
+
+**Prettier**
+- Används för att formatera koden och skapa en konsekvent kodstruktur.
+- Installerades som ett utvecklingsberoende.
+- Körs med kommandot `npm run format`.
+
+## AI-användning och granskning
+
+Jag har använt ChatGPT som ett AI-verktyg under utvecklingen och testningen av min portfolio.
+
+**Vad AI hjälpte till med:**
+
+- Föreslog E2E-testfall för startsidan, projektsektionen och filtreringsfunktionen.
+- Hjälpte till att analysera felmeddelanden från Playwright.
+- Identifierade problemet med duplicerade HTML-ID:n i projektsektionen.
+- Föreslog en lösning med React useEffect för att hantera scrollningen tillbaka till projektsektionen.
+
+**Min granskning av AI:s förslag:**
+
+Jag granskade förslagen och anpassade testkoden efter min befintliga projektstruktur och mina komponenter.
+
+Jag behövde även kontrollera Playwrights felmeddelanden och justera koden när de första testförsöken misslyckades.
+
+Efter ändringarna körde jag testerna igen för att kontrollera att lösningarna fungerade.
+
+**Resultat:**
+
+AI användes som ett stöd i utvecklingsarbetet, men jag granskade och testade förslagen innan jag behöll ändringarna i projektet.
+
+
 ## Reflektion
 
 ### Komponentarkitektur och state

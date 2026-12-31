@@ -1,4 +1,3 @@
-
 import offertorImage from "../assets/pictures/offertor/offertor-main-pic.png";
 import backOfficeImage from "../assets/pictures/back-office/shop-portal-main-pic.png";
 import juniperImage from "../assets/pictures/juniper/juniper-main-pic.png";
@@ -50,8 +49,6 @@ import gbGallery3 from "../assets/pictures/gb/produkter.png";
 import gbGallery4 from "../assets/pictures/gb/sektion.png";
 import gbGallery5 from "../assets/pictures/gb/Skärmbild.png";
 
-
-
 export interface ProjectImage {
   src: string;
   alt: string;
@@ -77,17 +74,12 @@ export const projects: Project[] = [
     slug: "offertor",
     number: "01",
     title: "Offertor",
-    description: 
+    description:
       "Ett pågående designprojekt i Figma med fokus på att skapa ett tydligt och användarvänligt offertverktyg för hantverkare. Fokus ligger på ökad försäljning med hjälp av en intuitiv design och användarupplevelse.",
     image: offertorImage,
     alt: "Designskisser och gränssnitt för Offertor i Figma",
     role: "UI/UX-design",
-    technologies: [
-      "Design", 
-      "Figma",
-      "UI/UX",
-      "SVG"
-    ],
+    technologies: ["Design", "Figma", "UI/UX", "SVG"],
     type: "Designprojekt",
     gallery: [
       { src: offertorGallery2, alt: "Inloggad vy i Offertor" },
@@ -96,9 +88,9 @@ export const projects: Project[] = [
       { src: offertorGallery5, alt: "Mobilvy 2 för Offertor" },
       { src: offertorGallery6, alt: "Sektion 1 för Offertor" },
       { src: offertorGallery7, alt: "Sektion 2 för Offertor" },
-      { src: offertorGallery1, alt: "Figma-design för Offertor" }
+      { src: offertorGallery1, alt: "Figma-design för Offertor" },
     ],
-    githubUrl: "https://github.com/RasmusFranssonHub/offertor"
+    githubUrl: "https://github.com/RasmusFranssonHub/offertor",
   },
   {
     slug: "back-office",
@@ -110,12 +102,12 @@ export const projects: Project[] = [
     alt: "Förhandsvisning av Shop Portal Back-office",
     role: "Fullstack-utveckling",
     technologies: [
-      "React", 
-      "TypeScript", 
-      "Node.js", 
-      "Express", 
-      "MySQL", 
-      "REST API", 
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MySQL",
+      "REST API",
       "Design",
       "Figma",
       "UI/UX",
@@ -124,7 +116,7 @@ export const projects: Project[] = [
       "HTML",
       "SCSS",
       "JavaScript",
-      "MongoDB"
+      "MongoDB",
     ],
     type: "Webbapplikation",
     gallery: [
@@ -132,23 +124,23 @@ export const projects: Project[] = [
       { src: backOfficeGallery2, alt: "Produktvy i Shop Portal" },
       { src: backOfficeGallery3, alt: "Ordrar i Shop Portal" },
       { src: backOfficeGallery4, alt: "Kategorier i Shop Portal" },
-      { src: backOfficeGallery5, alt: "Lägg till produkt i Shop Portal" }
+      { src: backOfficeGallery5, alt: "Lägg till produkt i Shop Portal" },
     ],
-    githubUrl: "https://github.com/RasmusFranssonHub/api-db-e-shop"
+    githubUrl: "https://github.com/RasmusFranssonHub/api-db-e-shop",
   },
   {
     slug: "juniper",
     number: "03",
     title: "Juniper",
-    description: 
+    description:
       "Ett grupprojekt med fokus på UI/UX-design, produktutveckling och användarvänliga webbgränssnitt. Given design av annan grupp, med fokus på att implementera designen i en fungerande webbapplikation.",
     image: juniperImage,
     alt: "Gränssnittsdesign och vyer från projektet Juniper",
     role: "UI/UX-design och frontendutveckling",
     technologies: [
-      "JavaScript", 
-      "CSS", 
-      "Design", 
+      "JavaScript",
+      "CSS",
+      "Design",
       "Figma",
       "UI/UX",
       "SVG",
@@ -162,10 +154,10 @@ export const projects: Project[] = [
       { src: juniperGallery1, alt: "Huvudvy i Juniper" },
       { src: juniperGallery2, alt: "Produktvy i Juniper" },
       { src: juniperGallery3, alt: "Ordrar i Juniper" },
-      { src: juniperGallery4, alt: "Kategorier i Juniper" }
+      { src: juniperGallery4, alt: "Kategorier i Juniper" },
     ],
-    githubUrl: "https://github.com/RasmusFranssonHub/grafiska-vektyg-given-design"
-    
+    githubUrl:
+      "https://github.com/RasmusFranssonHub/grafiska-vektyg-given-design",
   },
   {
     slug: "ai-svg-lab",
@@ -177,15 +169,15 @@ export const projects: Project[] = [
     alt: "AI-genererad kampanjbild för Bullens Pilsnerchips med neonljus och TV-shop-tema",
     role: "Design och frontendutveckling",
     technologies: [
-      "HTML", 
-      "SCSS", 
-      "JavaScript", 
-      "SVG", 
+      "HTML",
+      "SCSS",
+      "JavaScript",
+      "SVG",
       "GSAP",
       "Figma",
       "Design",
       "UI/UX",
-      "CSS"
+      "CSS",
     ],
     type: "Webbplats",
     gallery: [
@@ -193,9 +185,9 @@ export const projects: Project[] = [
       { src: aiSvgLabGallery2, alt: "Figma flow" },
       { src: aiSvgLabGallery3, alt: "Bakgrund AI design" },
       { src: aiSvgLabGallery4, alt: "Logo figma design gul" },
-      { src: aiSvgLabGallery5, alt: "Logo figma design röd" }
+      { src: aiSvgLabGallery5, alt: "Logo figma design röd" },
     ],
-    githubUrl: "https://github.com/RasmusFranssonHub/ai-svg-lab"
+    githubUrl: "https://github.com/RasmusFranssonHub/ai-svg-lab",
   },
   {
     slug: "book-api",
@@ -218,16 +210,16 @@ export const projects: Project[] = [
       "SCSS",
       "UI/UX",
       "Design",
-      "Figma"
+      "Figma",
     ],
     type: "API",
     gallery: [
       { src: bookApiGallery1, alt: "Login vy" },
       { src: bookApiGallery2, alt: "Bok informationssida med recensioner" },
       { src: bookApiGallery3, alt: "Startsida med alla böcker" },
-      { src: bookApiGallery5, alt: "Admin panel" }
+      { src: bookApiGallery5, alt: "Admin panel" },
     ],
-    githubUrl: "https://github.com/RasmusFranssonHub/api-book-group"
+    githubUrl: "https://github.com/RasmusFranssonHub/api-book-group",
   },
   {
     slug: "gb",
@@ -238,21 +230,15 @@ export const projects: Project[] = [
     image: gbImage,
     alt: "Förhandsvisning av GB:s digitala kampanjkoncept",
     role: "UI/UX-design och konceptutveckling",
-    technologies: [
-      "Figma",
-      "UI/UX",
-      "Design",
-      "SVG"
-    ],
+    technologies: ["Figma", "UI/UX", "Design", "SVG"],
     type: "Design",
     gallery: [
       { src: gbGallery1, alt: "Cookies" },
       { src: gbGallery2, alt: "Footer" },
       { src: gbGallery3, alt: "Produkter" },
       { src: gbGallery4, alt: "Sektion" },
-      { src: gbGallery5, alt: "Skärmbild" }
+      { src: gbGallery5, alt: "Skärmbild" },
     ],
-    githubUrl: "https://github.com/RasmusFranssonHub/grafiska-vektyg"
+    githubUrl: "https://github.com/RasmusFranssonHub/grafiska-vektyg",
   },
 ];
-

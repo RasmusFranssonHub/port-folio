@@ -27,62 +27,56 @@ const personalInfo = [
 function About() {
   return (
     <section id="about" className="about">
-
       {/* Section number */}
       <span className="about__number">01</span>
 
-        {/* Intro */}
-        <div className="about__intro">
-
+      {/* Intro */}
+      <div className="about__intro">
         <h2 className="about__title">
-            UTVECKLAR
-            <br />
-            IDÉER TILL
-            <br />
-            VERKLIGHET.
+          UTVECKLAR
+          <br />
+          IDÉER TILL
+          <br />
+          VERKLIGHET.
         </h2>
 
         <div className="about__intro-text">
-            <p className="about-paragraph">
+          <p className="about-paragraph">
             Jag är en frontendutvecklare som brinner för att skapa moderna,
             användarvänliga och funktionella webbupplevelser.
-            </p>
+          </p>
 
-            <p className="about-paragraph">
+          <p className="about-paragraph">
             Jag gillar att lösa problem, lära mig ny teknik och bygga projekt
-            som gör skillnad. Just nu studerar jag webbutveckling och söker
-            nya möjligheter där jag kan utvecklas och bidra.
-            </p>
+            som gör skillnad. Just nu studerar jag webbutveckling och söker nya
+            möjligheter där jag kan utvecklas och bidra.
+          </p>
         </div>
 
         <img
-            className="about__image"
-            src={datorHome}
-            alt="Arbetsplats med dator"
+          className="about__image"
+          src={datorHome}
+          alt="Arbetsplats med dator"
         />
-
-        </div>
-
+      </div>
 
       {/* Information */}
       <div className="about__details">
-
         <div className="about__column">
           <h3>MIN RESA</h3>
 
           <p>
-            Jag har alltid haft ett stort intresse för teknik, 
-            design och hur saker fungerar. Under min utbildning 
-            har jag fått kombinera det kreativa med det tekniska, 
-            och upptäckt hur kul det är att bygga webbapplikationer 
-            från idé till verklighet.
-            </p>
- 
-            <p>
-            Jag trivs i hela utvecklingsprocessen - från planering och 
-            design till utveckling och lansering. Mitt mål är att fortsätta utvecklas, 
-            ta mig an större projekt och arbeta i team där jag kan bidra med både struktur, 
-            engagemang och nya idéer.
+            Jag har alltid haft ett stort intresse för teknik, design och hur
+            saker fungerar. Under min utbildning har jag fått kombinera det
+            kreativa med det tekniska, och upptäckt hur kul det är att bygga
+            webbapplikationer från idé till verklighet.
+          </p>
+
+          <p>
+            Jag trivs i hela utvecklingsprocessen - från planering och design
+            till utveckling och lansering. Mitt mål är att fortsätta utvecklas,
+            ta mig an större projekt och arbeta i team där jag kan bidra med
+            både struktur, engagemang och nya idéer.
           </p>
         </div>
 
@@ -117,9 +111,7 @@ function About() {
             ))}
           </div>
         </div>
-
       </div>
-
     </section>
   );
 }
