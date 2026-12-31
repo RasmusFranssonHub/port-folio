@@ -1,6 +1,6 @@
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import "./Contact.scss";
-import arrowRight from "../../assets/icons/arrow-right 4.svg"
+import arrowRight from "../../assets/icons/arrow-right-white.svg";
 
 type FormData = {
   name: string;
@@ -24,6 +24,7 @@ export default function Contact() {
   const [formData, setFormData] = useState<FormData>(initialFormData);
   const [errors, setErrors] = useState<FormErrors>({});
   const [successMessage, setSuccessMessage] = useState("");
+  const [errorMessage, setErrorMessage] = useState("");
 
   const handleChange = (
     event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -72,23 +73,46 @@ export default function Contact() {
     return newErrors;
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
     const newErrors = validateForm();
     setErrors(newErrors);
 
-    if (Object.keys(newErrors).length > 0) {
-      setSuccessMessage("");
-      return;
+  if (Object.keys(errors).length > 0) {
+    setErrorMessage("Hoppsan! Du missade något fält.");
+    setSuccessMessage("");
+    return;
+  }
+
+  setErrorMessage("");
+
+    try {
+      const response = await fetch(
+        "https://formspree.io/f/mzedkvbb",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify(formData),
+        }
+      );
+
+      if (!response.ok) {
+        setErrorMessage("Kunde inte skicka meddelandet. Försök igen.");
+        setSuccessMessage("");
+        return;
+      }
+
+      setErrorMessage("");
+      setSuccessMessage("Tack! Ditt meddelande har skickats.");
+      setFormData(initialFormData);
+      setErrors({});
+    } catch {
+      setErrorMessage("Något gick fel. Kontrollera din anslutning.");
     }
-
-    setSuccessMessage(
-      "Tack för ditt meddelande!"
-    );
-
-    setFormData(initialFormData);
-    setErrors({});
   };
 
   return (
@@ -113,11 +137,11 @@ export default function Contact() {
             </p>
           </div>
 
-          <form
-            className="contact__form"
-            onSubmit={handleSubmit}
-            noValidate
-          >
+            <form
+              className="contact__form"
+              onSubmit={handleSubmit}
+              noValidate
+            >
             <div className="contact__fields">
               <div className="contact__field">
                 <label htmlFor="name"></label>
@@ -237,11 +261,18 @@ export default function Contact() {
               />
             </button>
 
+            {errorMessage && (
+              <p className="contact__error-msg" role="alert">
+                {errorMessage}
+              </p>
+            )}
+
             {successMessage && (
               <p className="contact__success" role="status">
                 {successMessage}
               </p>
             )}
+
           </form>
         </div>
 
@@ -289,7 +320,12 @@ export default function Contact() {
               />
           </a>
 
-          <div className="contact__location">
+          <a
+            href="https://www.google.se/maps?q=Härnösand"
+            target="_blank"
+            rel="noreferrer"
+            >
+
             <span className="contact__footer-label">PLATS</span>
             <span className="contact__footer-value">
               Härnösand, Sverige
@@ -300,7 +336,7 @@ export default function Contact() {
                 aria-hidden="true"
                 className="arrow-icon"
               />
-          </div>
+          </a>
         </footer>
       </div>
     </section>

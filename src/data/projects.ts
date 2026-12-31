@@ -14,18 +14,18 @@ import offertorGallery2 from "../assets/pictures/offertor/inloggad2.png";
 import offertorGallery3 from "../assets/pictures/offertor/Landing-page.png";
 import offertorGallery4 from "../assets/pictures/offertor/mobil2.png";
 import offertorGallery5 from "../assets/pictures/offertor/mobil3.png";
-import offertorGallery6 from "../assets/pictures/offertor/sektion1.png";
-import offertorGallery7 from "../assets/pictures/offertor/sektion2.png";
+import offertorGallery6 from "../assets/pictures/offertor/responsiv-mobil.png";
+import offertorGallery7 from "../assets/pictures/offertor/sektion1.png";
 
 // for back-office project
 import backOfficeGallery1 from "../assets/pictures/back-office/e-shop-add-kategori.png";
 import backOfficeGallery2 from "../assets/pictures/back-office/e-shop-add-product.png";
 import backOfficeGallery3 from "../assets/pictures/back-office/e-shop-kategorier.png";
 import backOfficeGallery4 from "../assets/pictures/back-office/e-shop-produkter.png";
-import backOfficeGallery5 from "../assets/pictures/back-office/skärmklipp.png";
+import backOfficeGallery5 from "../assets/pictures/back-office/Skärmbild.png";
 
 // for juniper project
-import juniperGallery1 from "../assets/pictures/juniper/Skärmklipp.png";
+import juniperGallery1 from "../assets/pictures/juniper/Skärmbild.png";
 import juniperGallery2 from "../assets/pictures/juniper/juniperImage.png";
 import juniperGallery3 from "../assets/pictures/juniper/Footer.png";
 import juniperGallery4 from "../assets/pictures/juniper/carousel-2.png";
@@ -38,7 +38,7 @@ import aiSvgLabGallery4 from "../assets/pictures/ai-svg-lab/CHIPS-GUL.png";
 import aiSvgLabGallery5 from "../assets/pictures/ai-svg-lab/CHIPS-RÖD.png";
 
 // for book-api project
-import bookApiGallery1 from "../assets/pictures/book-api/Skärmklipp.png";
+import bookApiGallery1 from "../assets/pictures/book-api/Skärmbild.png";
 import bookApiGallery2 from "../assets/pictures/book-api/book-info-recension.png";
 import bookApiGallery3 from "../assets/pictures/book-api/book-logged-in.png";
 import bookApiGallery5 from "../assets/pictures/book-api/book-admin.png";
@@ -48,7 +48,8 @@ import gbGallery1 from "../assets/pictures/gb/cookies.png";
 import gbGallery2 from "../assets/pictures/gb/Footer.png";
 import gbGallery3 from "../assets/pictures/gb/produkter.png";
 import gbGallery4 from "../assets/pictures/gb/sektion.png";
-import gbGallery5 from "../assets/pictures/gb/Skärmklipp.png";
+import gbGallery5 from "../assets/pictures/gb/Skärmbild.png";
+
 
 
 export interface ProjectImage {
@@ -83,17 +84,19 @@ export const projects: Project[] = [
     role: "UI/UX-design",
     technologies: [
       "Design", 
-      "Figma"
+      "Figma",
+      "UI/UX",
+      "SVG"
     ],
     type: "Designprojekt",
     gallery: [
-      { src: offertorGallery1, alt: "Figma-design för Offertor" },
       { src: offertorGallery2, alt: "Inloggad vy i Offertor" },
       { src: offertorGallery3, alt: "Landingssida för Offertor" },
       { src: offertorGallery4, alt: "Mobilvy 1 för Offertor" },
       { src: offertorGallery5, alt: "Mobilvy 2 för Offertor" },
       { src: offertorGallery6, alt: "Sektion 1 för Offertor" },
-      { src: offertorGallery7, alt: "Sektion 2 för Offertor" }
+      { src: offertorGallery7, alt: "Sektion 2 för Offertor" },
+      { src: offertorGallery1, alt: "Figma-design för Offertor" }
     ],
     githubUrl: "https://github.com/RasmusFranssonHub/offertor"
   },
@@ -114,7 +117,14 @@ export const projects: Project[] = [
       "MySQL", 
       "REST API", 
       "Design",
-      "Figma"
+      "Figma",
+      "UI/UX",
+      "SVG",
+      "CSS",
+      "HTML",
+      "SCSS",
+      "JavaScript",
+      "MongoDB"
     ],
     type: "Webbapplikation",
     gallery: [
@@ -139,7 +149,13 @@ export const projects: Project[] = [
       "JavaScript", 
       "CSS", 
       "Design", 
-      "Figma"
+      "Figma",
+      "UI/UX",
+      "SVG",
+      "HTML",
+      "SCSS",
+      "JavaScript",
+      "TypeScript",
     ],
     type: "Webbapplikation",
     gallery: [
@@ -160,7 +176,17 @@ export const projects: Project[] = [
     image: aiSvgLabImage,
     alt: "AI-genererad kampanjbild för Bullens Pilsnerchips med neonljus och TV-shop-tema",
     role: "Design och frontendutveckling",
-    technologies: ["HTML", "SCSS", "JavaScript", "SVG", "GSAP"],
+    technologies: [
+      "HTML", 
+      "SCSS", 
+      "JavaScript", 
+      "SVG", 
+      "GSAP",
+      "Figma",
+      "Design",
+      "UI/UX",
+      "CSS"
+    ],
     type: "Webbplats",
     gallery: [
       { src: aiSvgLabGallery1, alt: "Chips AI design" },
@@ -185,7 +211,14 @@ export const projects: Project[] = [
       "REST API",
       "MongoDB",
       "Node.js",
-      "Express"
+      "Express",
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "SCSS",
+      "UI/UX",
+      "Design",
+      "Figma"
     ],
     type: "API",
     gallery: [
@@ -208,7 +241,8 @@ export const projects: Project[] = [
     technologies: [
       "Figma",
       "UI/UX",
-      "Design"
+      "Design",
+      "SVG"
     ],
     type: "Design",
     gallery: [
@@ -216,7 +250,7 @@ export const projects: Project[] = [
       { src: gbGallery2, alt: "Footer" },
       { src: gbGallery3, alt: "Produkter" },
       { src: gbGallery4, alt: "Sektion" },
-      { src: gbGallery5, alt: "Skärmklipp" }
+      { src: gbGallery5, alt: "Skärmbild" }
     ],
     githubUrl: "https://github.com/RasmusFranssonHub/grafiska-vektyg"
   },
